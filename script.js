@@ -3,9 +3,9 @@ var SITE={
   playlist:'https://music.apple.com/us/playlist/website/pl.u-RRbVVD1TmjRWxV1',
 
   projects:[
-    {title:'Virtual Birthday Card',blurb:'Birthday card I built to send to distant loved ones created using URLSearchParams which allows me to customize the recipient.',image:'bday-card.png',github:'https://github.com/zahararm/virtual-birthday-card'},
-    {title:'Budgie',blurb:'Fun budget tracker that calculates your net savings/savings rate and if you’re over/under budget.',image:'budget-tracker.png',github:'https://github.com/zahararm/budgie'},
-    {title:'Chillodoro',blurb:'An interactive site for studying featuring rain, wave, and fire sounds along with a task list and focus timer!.',image:'relaxing-pomodoro.png',github:'https://github.com/zahararm/chillodoro'}
+    {title:'Budgie',blurb:'My budget tracker that shows how much of your income you are keeping! Your name and every category are customizable, and it calculates your net savings and savings rate as you type.',image:'budgie.svg',github:'https://github.com/zahararm/budgie',live:'https://zahararm.github.io/budgie/'},
+    {title:'Peze',blurb:'Security gate I built for my repos that scans pull requests for leaked secrets and risky code before anything merges!',image:'peze.svg',github:'https://github.com/zahararm/peze'},
+    {title:'Chillodoro',blurb:'My cozy study site with a focus timer, task list, and rain, wave, and fire sounds to chill to while you work!',image:'relaxing-pomodoro.png',github:'https://github.com/zahararm/chillodoro',live:'https://zahararm.github.io/chillodoro/'}
   ],
 
   folders:[
@@ -19,9 +19,8 @@ var lbOpen=false,fdOpen=false;
 (function(){
   var g=document.getElementById('projects');
   SITE.projects.forEach(function(p){
-    var a=document.createElement('a');a.className='card sw';a.href=p.github;a.target='_blank';a.rel='noopener noreferrer';
-    a.setAttribute('aria-label',p.title+' on GitHub');
-    a.innerHTML='<div class="shot"><span>'+(p.image?p.image.split('/').pop():'Project image')+'</span>'+(p.image?'<img src="'+p.image+'" alt="'+p.title+' screenshot" onerror="this.remove()">':'')+'</div><h3>'+p.title+'</h3><p>'+p.blurb+'</p><span class="gh">View on GitHub ↗</span>';
+    var a=document.createElement('article');a.className='card sw';
+    a.innerHTML='<div class="shot"><span>'+(p.image?p.image.split('/').pop():'Project image')+'</span>'+(p.image?'<img src="'+p.image+'" alt="'+p.title+' screenshot" onerror="this.remove()">':'')+'</div><h3>'+p.title+'</h3><p>'+p.blurb+'</p><span class="links">'+(p.live?'<a class="gh" href="'+p.live+'" target="_blank" rel="noopener noreferrer" aria-label="'+p.title+' live site">Live site \u2197</a>':'')+'<a class="gh" href="'+p.github+'" target="_blank" rel="noopener noreferrer" aria-label="'+p.title+' on GitHub">View on GitHub \u2197</a></span>';
     g.appendChild(a);
   });
   var fg=document.getElementById('fgrid');
