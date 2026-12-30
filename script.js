@@ -4,8 +4,8 @@ var SITE={
 
   projects:[
     {title:'Virtual Birthday Card',blurb:'Birthday card I built to send to distant loved ones created using URLSearchParams which allows me to customize the recipient.',image:'bday-card.png',github:'https://github.com/zahararm/virtual-birthday-card'},
-    {title:'Budget Tracker',blurb:'Fun budget tracker that calculates your net savings/savings rate and if you’re over/under budget.',image:'budget-tracker.png',github:'https://github.com/zahararm/budgie'},
-    {title:'Pomodoro Study Site',blurb:'An interactive site for studying featuring rain, wave, and fire sounds along with a task list and focus timer!.',image:'relaxing-pomodoro.png',github:'https://github.com/zahararm/chillodoro'}
+    {title:'Budgie',blurb:'Fun budget tracker that calculates your net savings/savings rate and if you’re over/under budget.',image:'budget-tracker.png',github:'https://github.com/zahararm/budgie'},
+    {title:'Chillodoro',blurb:'An interactive site for studying featuring rain, wave, and fire sounds along with a task list and focus timer!.',image:'relaxing-pomodoro.png',github:'https://github.com/zahararm/chillodoro'}
   ],
 
   folders:[
