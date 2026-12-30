@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171233"/><stop offset=".55" stop-color="#241447"/><stop offset="1" stop-color="#3b1454"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8fcb"/><stop offset="1" stop-color="#b9a4ff"/></linearGradient></defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<circle cx="1050" cy="110" r="260" fill="#ff8fcb" opacity=".18"/><circle cx="90" cy="820" r="300" fill="#7c5cff" opacity=".20"/>
+<rect x="110" y="105" width="980" height="690" rx="28" fill="#100c24" stroke="#4a3a7a" stroke-width="3"/>
+<circle cx="165" cy="160" r="14" fill="#ff6b81"/><circle cx="212" cy="160" r="14" fill="#ffb81c"/><circle cx="259" cy="160" r="14" fill="#62c79b"/>
+<text x="600" y="172" font-family="monospace" font-size="30" fill="#9b8fd0" text-anchor="middle">pull request #42 — code gate</text>
+<line x1="110" y1="205" x2="1090" y2="205" stroke="#33265e" stroke-width="3"/>
+<text x="165" y="300" font-family="monospace" font-size="64" font-weight="bold" fill="url(#acc)">peze</text>
+<text x="165" y="352" font-family="monospace" font-size="30" fill="#cfc6f5">scanning changed files…</text>
+<g font-family="monospace" font-size="36" fill="#ece8ff">
+<text x="165" y="445"><tspan fill="#62c79b">✓</tspan>  secret scan — no leaked keys</text>
+<text x="165" y="520"><tspan fill="#62c79b">✓</tspan>  syntax check — python + js</text>
+<text x="165" y="595"><tspan fill="#62c79b">✓</tspan>  json validation</text>
+<text x="165" y="670"><tspan fill="#62c79b">✓</tspan>  tests passed</text></g>
+<rect x="165" y="705" width="520" height="62" rx="31" fill="#173d2c" stroke="#62c79b" stroke-width="3"/>
+<text x="425" y="747" font-family="monospace" font-size="30" font-weight="bold" fill="#8fe3bb" text-anchor="middle">NO AUTOMATED FINDINGS</text>
+</svg>

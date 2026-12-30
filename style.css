@@ -516,9 +516,16 @@ h2 {
   color: #3b3b86;
 }
 
-.gh {
-  display: block;
+.links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
   margin: 6px 2px 0;
+}
+
+.gh {
+  display: inline-block;
+  color: var(--ink);
   font-size: 12px;
   font-weight: 700;
   text-decoration: underline;
