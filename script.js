@@ -2,12 +2,10 @@ var SITE={
 
   playlist:'https://music.apple.com/us/playlist/website/pl.u-RRbVVD1TmjRWxV1',
 
-  notify:{topic:'zahara-site-1c39a387acb0c3c0bab1',delay:6},
-
   projects:[
     {title:'Virtual Birthday Card',blurb:'Birthday card I built to send to distant loved ones created using URLSearchParams which allows me to customize the recipient.',image:'bday-card.png',github:'https://github.com/zahararm/virtual-birthday-card'},
-    {title:'Budget Tracker',blurb:'Fun budget tracker that calculates your net savings/savings rate and if you’re over/under budget.',image:'budget-tracker.png',github:'https://github.com/zahararm/budget-tracker'},
-    {title:'Pomodoro Study Site',blurb:'An interactive site for studying featuring rain, wave, and fire sounds along with a task list and focus timer!.',image:'relaxing-pomodoro.png',github:'https://github.com/zahararm/relaxing-pomodoro'}
+    {title:'Budget Tracker',blurb:'Fun budget tracker that calculates your net savings/savings rate and if you’re over/under budget.',image:'budget-tracker.png',github:'https://github.com/zahararm/budgie'},
+    {title:'Pomodoro Study Site',blurb:'An interactive site for studying featuring rain, wave, and fire sounds along with a task list and focus timer!.',image:'relaxing-pomodoro.png',github:'https://github.com/zahararm/chillodoro'}
   ],
 
   folders:[
@@ -257,28 +255,3 @@ document.querySelectorAll('.card,.tile').forEach(function(c){
   });
   c.addEventListener('pointerleave',function(){c.style.transform=''});
 });
-
-(function(){
-  var cfg=SITE.notify||{};
-  if(!cfg.topic)return;                                                    
-  try{
-    if(/[?&]me(&|$)/.test(location.search))localStorage.setItem('owner','1'); 
-    if(localStorage.getItem('owner'))return;
-  }catch(e){}
-  if(location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname))return; 
-  if(navigator.webdriver||/bot|crawl|spider|headless|lighthouse|preview|slurp/i.test(navigator.userAgent))return; 
-  try{if(Date.now()-(+localStorage.getItem('lastPing')||0)<12*36e5)return}catch(e){}  
-  function send(){
-    try{localStorage.setItem('lastPing',Date.now())}catch(e){}
-    var ref='direct';try{if(document.referrer)ref=new URL(document.referrer).hostname}catch(e){}
-    var dev=matchMedia('(pointer:coarse)').matches?(Math.min(screen.width,screen.height)>=600?'tablet':'phone'):'computer';
-    var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){}
-    var msg='Someone visted!: '+dev+', from '+ref+(tz?', '+tz:'');   
-    fetch('https://ntfy.sh/'+encodeURIComponent(cfg.topic)+'?title='+encodeURIComponent('Portfolio visitor')+'&tags=eyes',{method:'POST',body:msg,mode:'no-cors',keepalive:true}).catch(function(){});
-  }
-  setTimeout(function(){
-    if(!document.hidden)return send();
-    document.addEventListener('visibilitychange',function f(){if(!document.hidden){document.removeEventListener('visibilitychange',f);send()}});
-  },(cfg.delay||6)*1000);
-})();
- 
