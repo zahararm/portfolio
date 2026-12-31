@@ -5,7 +5,7 @@ var SITE={
   projects:[
     {title:'Budgie',blurb:'My budget tracker that shows how much of your income you are keeping! Your name and every category are customizable, and it calculates your net savings and savings rate as you type.',image:'budgie.svg',github:'https://github.com/zahararm/budgie',live:'https://zahararm.github.io/budgie/'},
     {title:'Peze',blurb:'Security gate I built for my repos that scans pull requests for leaked secrets and risky code before anything merges!',image:'peze.svg',github:'https://github.com/zahararm/peze'},
-    {title:'Chillodoro',blurb:'My cozy study site with a focus timer, task list, and rain, wave, and fire sounds to chill to while you work!',image:'relaxing-pomodoro.png',github:'https://github.com/zahararm/chillodoro',live:'https://zahararm.github.io/chillodoro/'}
+    {title:'Scrap Squad',blurb:'My digital sticker book! Create characters with braids, locs, and curls, dress them up, and drag stickers onto your pages.',image:'scrap-squad.svg',github:'https://github.com/zahararm/scrap-squad',live:'https://zahararm.github.io/scrap-squad/'}
   ],
 
   folders:[
